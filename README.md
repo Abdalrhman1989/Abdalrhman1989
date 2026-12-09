@@ -6,7 +6,9 @@
 
 I build full-stack applications and AI agents, and bring a background in design and film to how I build products.
 
-[Portfolio](https://www.servixerspace.dk) · [LinkedIn](https://www.linkedin.com/in/abd-alrhman-al-darra-45160911b) · [Instagram](https://www.instagram.com/abdalrhman.darra/) · [Film showcase](https://youtu.be/201YsMDR124)
+[Portfolio](https://www.servixerspace.dk) · [LinkedIn](https://www.linkedin.com/in/abd-alrhman-al-darra-45160911b) · [Instagram](https://www.instagram.com/abdalrhman.darra/)
+
+<img src="./assets/lofi-banner.gif" width="720" alt="Looping illustration of Abd Alrhman working at his desk">
 
 </div>
 
@@ -24,8 +26,5 @@ I build full-stack applications and AI agents, and bring a background in design 
 
 My background spans **Web Development at UCL**, **Multimedia Design at Zealand**, and **Film & TV Production at NEXT**. I’m studying **Game Technology at the IT University of Copenhagen** and exploring blockchain applications and interactive 3D.
 
-## Film showcase
-
-[![Watch my filmmaking showcase on YouTube](https://img.youtube.com/vi/201YsMDR124/maxresdefault.jpg)](https://youtu.be/201YsMDR124)
 
 For software, AI, or creative technology collaborations, [connect with me on LinkedIn](https://www.linkedin.com/in/abd-alrhman-al-darra-45160911b).
