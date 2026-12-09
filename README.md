@@ -6,7 +6,7 @@
 
 I build full-stack applications and AI workflows, with a background in film and digital media.
 
-[Portfolio](https://www.servixerspace.dk) · [LinkedIn](https://www.linkedin.com/in/abd-alrhman-al-darra-45160911b) · [Film showcase](https://youtu.be/201YsMDR124)
+[Portfolio](https://www.servixerspace.dk) · [LinkedIn](https://www.linkedin.com/in/abd-alrhman-al-darra-45160911b) · [Instagram](https://www.instagram.com/abdalrhman.darra/) · [Film showcase](https://youtu.be/201YsMDR124)
 
 </div>
 
