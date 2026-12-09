@@ -4,28 +4,25 @@
 
 **Software Engineer · AI Developer · Creative Technologist**
 
-I build full-stack applications and AI workflows, with a background in film and digital media.
+I build full-stack applications and AI agents, and bring a background in design and film to how I build products.
 
 [Portfolio](https://www.servixerspace.dk) · [LinkedIn](https://www.linkedin.com/in/abd-alrhman-al-darra-45160911b) · [Instagram](https://www.instagram.com/abdalrhman.darra/) · [Film showcase](https://youtu.be/201YsMDR124)
 
 </div>
 
-## Selected work
+## What I do
 
-| Project | What I worked on |
+| Discipline | Focus |
 | --- | --- |
-| **Scout** | A hiring and freelance matching pilot. It explains what fits, flags questions to clarify, and introduces people only after both sides agree. |
-| **[REPAIRO](https://www.repairo.dk/book)** | Repair booking and workshop software covering customer requests, appointment flows, and internal operations. |
-| **AirPlate** | Web and mobile development during my internship, including React, Expo, maps, and real-time features. |
-| **[ServixerSpace](https://www.servixerspace.dk)** | My independent practice combining software development, AI automation, and digital production. |
+| **Software engineering** | Full-stack web and mobile applications, backend services, and APIs. I work with **Python, C#, ASP.NET Core, TypeScript, React, Next.js, and Node.js**. |
+| **AI agents & automation** | Conversational, voice, and task-oriented agents. I work with LLM integrations, tool calling, orchestration, embeddings, semantic search, retrieval-augmented generation (RAG), and workflow automation. |
+| **Databases & data analysis** | Data modeling, SQL, and PostgreSQL. I design application databases and analyze data to answer product and operational questions. |
+| **Design & visual production** | UI/UX, graphic design, brand identity, 3D animation, motion graphics, video editing, cinematography, and drone filmmaking. |
+| **Digital marketing** | Content strategy, social media, creative direction, and campaign production. I develop the visuals and messaging around a product, not just the product itself. |
 
-## How I work
+## Background & interests
 
-- **Applications:** TypeScript, React, Next.js, Node.js, and PostgreSQL. I build interfaces, APIs, and the data flows behind them.
-- **AI workflows:** LLM integrations, structured outputs, and tools that operate within explicit permission and consent rules.
-- **Creative production:** Filmmaking, motion design, and editing inform how I design interfaces and communicate ideas.
-
-My background includes **Web Development at UCL**, **Multimedia Design at Zealand**, and **Film & TV Production at NEXT**. I'm also studying **Game Technology at the IT University of Copenhagen**.
+My background spans **Web Development at UCL**, **Multimedia Design at Zealand**, and **Film & TV Production at NEXT**. I’m studying **Game Technology at the IT University of Copenhagen** and exploring blockchain applications and interactive 3D.
 
 ## Film showcase
 
